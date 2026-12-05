@@ -1,0 +1,38 @@
+appId: com.garageflow.desktop
+productName: GarageFlow
+copyright: Copyright © GarageFlow
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - nsis
+  icon: build/icon.png
+  artifactName: GarageFlow-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: GarageFlow
+mac:
+  target:
+    - dmg
+  category: public.app-category.business
+  icon: build/icon.png
+  artifactName: GarageFlow-${version}.${ext}
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Office
+  icon: build/icon.png
+  maintainer: GarageFlow <support@garageflow.app>
+  synopsis: GarageFlow workshop management
+  artifactName: GarageFlow-${version}.${ext}
+publish: null

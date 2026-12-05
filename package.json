@@ -1,0 +1,51 @@
+{
+  "name": "garageflow-desktop",
+  "productName": "GarageFlow",
+  "version": "1.0.0",
+  "description": "GarageFlow - Workshop management for desktop",
+  "author": {
+    "name": "GarageFlow",
+    "email": "support@garageflow.app"
+  },
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "electron": "electron . --no-sandbox",
+    "start": "concurrently -k \"vite --port 5173 --strictPort\" \"wait-on tcp:5173 && cross-env ELECTRON_DEV_URL=http://localhost:5173 electron . --no-sandbox\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "dist": "vite build && electron-builder",
+    "dist:win": "vite build && electron-builder --win",
+    "dist:linux": "vite build && electron-builder --linux",
+    "dist:mac": "vite build && electron-builder --mac"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.0",
+    "electron-updater": "^6.3.9",
+    "firebase": "^10.14.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.1.0",
+    "react-signature-canvas": "^1.0.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "globals": "^15.14.0",
+    "vite": "^6.0.5",
+    "wait-on": "^8.0.1"
+  },
+  "homepage": "https://garageflow.app"
+}

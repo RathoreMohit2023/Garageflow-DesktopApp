@@ -1,0 +1,38 @@
+/* GarageFlow design tokens - same palette as the mobile app (Styles/theme.js) */
+:root {
+  --bg-0: #0b1220;
+  --bg-1: #0f172a;
+  --bg-2: #1e293b;
+  --bg-3: #111827;
+  --card: #1e293b;
+  --card-2: #172033;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.32);
+
+  --accent: #fbbf24;
+  --accent-dark: #f59e0b;
+  --teal: #00adb5;
+  --teal-soft: #5eead4;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #fbbf24;
+  --sky: #38bdf8;
+  --violet: #a78bfa;
+
+  --text: #f8fafc;
+  --text-2: #cbd5e1;
+  --soft: #94a3b8;
+  --muted: #64748b;
+
+  --light-bg: #f8fafc;
+  --light-border: #cbd5e1;
+  --light-text: #0f172a;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
